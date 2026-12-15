@@ -1,0 +1,23 @@
+map MAP21 "Hell Keep"
+{
+    // Where the player goes after completing this map:
+    next = "MAP22"
+
+    // Optional secret exit destination:
+    // secretnext = "MAPxx"
+
+    // Sky texture and scroll speed:
+    sky1 = "SKY3", 0
+
+    // Optional level music:
+    // music = "D_M1.mid"
+
+    // Optional par time, in seconds:
+    // par = 0
+
+    // Optional cluster number:
+    // cluster = 1
+
+    // Optional intermission text:
+    // intermission = "Text shown after the map."
+}
