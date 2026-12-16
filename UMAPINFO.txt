@@ -1,0 +1,7 @@
+MAP MAP21
+{
+	levelname = "Hell Keep"
+	skytexture =  "sky3"
+	music = "D_M1"
+
+}
