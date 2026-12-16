@@ -10,6 +10,16 @@ maps
 		
 		resources
 		{
+			
+			resource0
+			{
+				type = 1;
+				location = "C:\\Users\\Rob\\Desktop\\UZDooom\\inferno";
+				option1 = 0;
+				option2 = 0;
+				notfortesting = 0;
+				requiredarchives = "";
+			}
 		}
 		defaultfloortexture = "MFLR8_4";
 		defaultceiltexture = "F_SKY1";
@@ -28,9 +38,9 @@ maps
 		overrideceilheight = false;
 		overridebrightness = false;
 		uselongtexturenames = false;
-		viewpositionx = -1511.539f;
-		viewpositiony = -231.4351f;
-		viewscale = 1.040407f;
+		viewpositionx = -212.6913f;
+		viewpositiony = -837.632f;
+		viewscale = 0.2802117f;
 		scriptcompiler = "zdoom_acs.cfg";
 		
 		grid
@@ -41,7 +51,7 @@ maps
 			backoffsety = 0;
 			backscalex = 100;
 			backscaley = 100;
-			gridsize = 64;
+			gridsize = 128;
 			gridrotate = 0;
 			gridoriginx = 0;
 			gridoriginy = 0;
