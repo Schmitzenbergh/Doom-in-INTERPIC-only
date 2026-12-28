@@ -38,9 +38,9 @@ maps
 		overrideceilheight = false;
 		overridebrightness = false;
 		uselongtexturenames = false;
-		viewpositionx = -212.6913f;
-		viewpositiony = -837.632f;
-		viewscale = 0.2802117f;
+		viewpositionx = 149.8599f;
+		viewpositiony = 1709.712f;
+		viewscale = 0.1275425f;
 		scriptcompiler = "zdoom_acs.cfg";
 		
 		grid
@@ -51,7 +51,7 @@ maps
 			backoffsety = 0;
 			backscalex = 100;
 			backscaley = 100;
-			gridsize = 128;
+			gridsize = 512;
 			gridrotate = 0;
 			gridoriginx = 0;
 			gridoriginy = 0;
@@ -116,7 +116,8 @@ maps
 				resource;
 				tabtype = 0;
 				scripttype = 1;
-				caretposition = 112;
+				caretposition = 666;
+				firstvisibleline = 11;
 				activetab = true;
 			}
 		}
